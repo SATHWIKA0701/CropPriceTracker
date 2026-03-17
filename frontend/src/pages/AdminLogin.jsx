@@ -52,7 +52,7 @@ export default function AdminLogin() {
           if (el) el.playbackRate = 0.50;
         }}
       >
-        <source src="/videos/farm-hero.mp4" type="video/mp4" />
+        <source src={import.meta.env.VITE_BG_VIDEO_URL} type="video/mp4" />
       </video>
 
       <div className="absolute inset-0 bg-gradient-to-br from-green-950/70 via-emerald-900/60 to-lime-700/35" />

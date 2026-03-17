@@ -247,7 +247,7 @@ export default function Home() {
             if (el) el.playbackRate = 0.50;
           }}
         >
-          <source src="/videos/farm-hero.mp4" type="video/mp4" />
+          <source src={import.meta.env.VITE_BG_VIDEO_URL} type="video/mp4" />
         </video>
 
         <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(5,46,22,0.68),rgba(21,128,61,0.58),rgba(132,204,22,0.25))]" />
