@@ -1,0 +1,13 @@
+node_modules
+.env
+.vercel
+dist
+
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+frontend/public/videos/
+backend/.env
+frontend/.env
